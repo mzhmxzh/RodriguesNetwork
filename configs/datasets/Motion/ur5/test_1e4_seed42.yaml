@@ -1,0 +1,4 @@
+dataset_path: "data/Motion/ur5/test_1e4_seed42.pt"
+ee_link: wrist_3_link
+num_frames: 16
+num_frames_obs: 8

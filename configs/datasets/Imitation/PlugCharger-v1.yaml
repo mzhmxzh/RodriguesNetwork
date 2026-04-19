@@ -1,0 +1,9 @@
+env_id: PlugCharger-v1
+data_path: data/Imitation/PlugCharger-v1/motionplanning/trajectory.state.pd_joint_delta_pos.physx_cpu.h5
+control_mode: pd_joint_delta_pos
+obs_horizon: 2
+act_horizon: 8
+pred_horizon: 16
+num_traj: 500
+max_episode_steps: 200
+total_iters: 300000

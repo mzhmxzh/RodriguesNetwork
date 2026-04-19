@@ -1,0 +1,9 @@
+# rodrigues net config
+nlayers: 10
+nheads: 4
+use_positional_encoding: True
+embedding_dim: 128
+is_mixed: True
+first_hard_layer: 0
+dim_feedforward: 256
+no_mask: True

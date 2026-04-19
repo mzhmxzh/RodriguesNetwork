@@ -1,0 +1,15 @@
+# joint encoders
+joint_encoders_hidden: []
+joint_encoders_act: relu
+# BoT config
+nlayers: 8
+nheads: 5
+use_positional_encoding: True
+embedding_dim: 250
+is_mixed: True
+first_hard_layer: 0
+dim_feedforward: 250
+no_mask: False
+# joint heads
+joint_heads_hidden: []
+joint_heads_act: relu

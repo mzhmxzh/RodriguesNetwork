@@ -1,0 +1,34 @@
+robot_name: ur5
+urdf_path: robot_models/urdf/ur5.urdf
+use_ik: true
+curobo_config_path: robot_models/curobo/ur5.yaml
+
+joint_names: [
+  'shoulder_pan_joint', 'shoulder_lift_joint', 'elbow_joint', 
+  'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint',
+]
+link_names: [
+  'base_link', 'shoulder_link', 'upper_arm_link', 'forearm_link', 
+  'wrist_1_link', 'wrist_2_link', 'wrist_3_link',
+]
+
+joint_parent_dict: 
+  shoulder_pan_joint: base_link
+  shoulder_lift_joint: shoulder_link
+  elbow_joint: upper_arm_link
+  wrist_1_joint: forearm_link
+  wrist_2_joint: wrist_1_link
+  wrist_3_joint: wrist_2_link
+
+link_parent_dict:
+  base_link: None
+  shoulder_link: shoulder_pan_joint
+  upper_arm_link: shoulder_lift_joint
+  forearm_link: elbow_joint
+  wrist_1_link: wrist_1_joint
+  wrist_2_link: wrist_2_joint
+  wrist_3_link: wrist_3_joint
+
+adjacency_pairs:
+  - [forearm_link, wrist_2_link]
+  - [wrist_1_link, wrist_3_link]

@@ -1,0 +1,15 @@
+obs_horizon: 2
+act_horizon: 8
+pred_horizon: 16
+clip_sample: True
+backbone: transformer
+backbone_params:
+  n_layer: 10
+  n_head: 4
+  n_emb: 320
+  p_drop_emb: 0.0
+  p_drop_attn: 0.01
+  causal_attn: True
+  time_as_cond: True
+  obs_as_cond: True
+  n_cond_layers: 0

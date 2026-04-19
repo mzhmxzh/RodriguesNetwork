@@ -1,0 +1,9 @@
+obs_horizon: 2
+act_horizon: 8
+pred_horizon: 16
+clip_sample: True
+backbone: unet
+backbone_params:
+  diffusion_step_embed_dim: 64
+  down_dims: [320, 320, 344]
+  n_groups: 8

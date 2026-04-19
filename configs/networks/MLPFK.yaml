@@ -1,0 +1,4 @@
+hidden_layers_dim: [768, 768, 768, 768, 768, 768]
+act: relu
+use_layer_norm: 0
+use_batch_norm: 0

@@ -1,0 +1,10 @@
+# rodrigues net config
+num_layers: 12
+joint_channels: 1
+link_channels: 3
+use_rodrigues_layer: true
+use_joint_layer: false
+use_self_attention_layer: false
+attention_dim: 0
+num_heads: 0
+dropout: 0

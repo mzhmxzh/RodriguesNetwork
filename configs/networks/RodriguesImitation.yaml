@@ -1,0 +1,17 @@
+obs_horizon: 2
+act_horizon: 8
+pred_horizon: 16
+clip_sample: True
+backbone: rodrigues
+backbone_params:
+  diffusion_step_embed_dim: 64
+  num_layers: 12
+  link_channels: 16
+  joint_channels: 8
+  global_token_dim: 128
+  use_rodrigues_layer: True
+  use_joint_layer: True
+  use_self_attention_layer: True
+  attention_dim: 256
+  num_heads: 8
+  dropout: 0.0

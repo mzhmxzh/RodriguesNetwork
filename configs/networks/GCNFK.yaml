@@ -1,0 +1,13 @@
+# gcn
+embedding_dim: 512
+hidden_layers_dim: [512, 512, 512, 512, 512, 512, 512]
+act: relu
+# root pose encoder
+root_encoder_hidden: [128]
+root_encoder_act: relu
+# qpos encoder
+qpos_encoder_hidden: [128]
+qpos_encoder_act: relu
+# link pose decoer
+link_decoder_hidden: [128]
+link_decoder_act: relu

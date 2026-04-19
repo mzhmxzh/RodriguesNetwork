@@ -1,0 +1,58 @@
+robot_name: leap_hand
+urdf_path: robot_models/urdf/leap_hand_simplified.urdf
+
+joint_names: [
+  'j0', 'j1', 'j2', 'j3', 
+  'j4', 'j5', 'j6', 'j7',
+  'j8', 'j9', 'j10', 'j11',
+  'j12', 'j13', 'j14', 'j15',
+]
+link_names: [
+  'hand_base_link', 
+  'mcp_joint', 'pip', 'dip', 'fingertip', 
+  'mcp_joint_2', 'pip_2', 'dip_2', 'fingertip_2', 
+  'mcp_joint_3', 'pip_3', 'dip_3', 'fingertip_3', 
+  'pip_4', 'thumb_pip', 'thumb_dip', 'thumb_fingertip', 
+]
+joint_parent_dict: 
+  j0: mcp_joint
+  j1: hand_base_link
+  j2: pip
+  j3: dip
+  j4: mcp_joint_2
+  j5: hand_base_link
+  j6: pip_2
+  j7: dip_2
+  j8: mcp_joint_3
+  j9: hand_base_link
+  j10: pip_3
+  j11: dip_3
+  j12: hand_base_link
+  j13: pip_4
+  j14: thumb_pip
+  j15: thumb_dip
+link_parent_dict:
+  hand_base_link: None
+  mcp_joint: j1
+  pip: j0
+  dip: j2
+  fingertip: j3
+  mcp_joint_2: j5
+  pip_2: j4
+  dip_2: j6
+  fingertip_2: j7
+  mcp_joint_3: j9
+  pip_3: j8
+  dip_3: j10
+  fingertip_3: j11
+  pip_4: j12
+  thumb_pip: j13
+  thumb_dip: j14
+  thumb_fingertip: j15
+
+adjacency_pairs:
+  - [hand_base_link, thumb_pip]
+  - [hand_base_link, thumb_dip]
+  - [mcp_joint, dip]
+  - [mcp_joint_2, dip_2]
+  - [mcp_joint_3, dip_3]

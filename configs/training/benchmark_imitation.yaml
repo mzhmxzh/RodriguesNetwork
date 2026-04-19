@@ -1,0 +1,12 @@
+sim_backend: cpu
+capture_video: True
+num_dataload_workers: 0
+batch_size: 1024
+lr: 0.0001
+betas: [0.95, 0.999]
+weight_decay: 0.000001
+num_eval_episodes: 100
+num_eval_envs: 10
+eval_freq: 10000
+log_freq: 1000
+save_freq: null

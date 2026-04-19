@@ -1,0 +1,8 @@
+__pycache__
+.vscode
+experiments
+wandb
+data
+_C.so
+build
+tea_debug.log
